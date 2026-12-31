@@ -46,7 +46,7 @@ I turn raw datasets into clear, actionable business insights through exploratory
 
 ### 🎓 Education
 * **Data Analytics Certification** (1-Year Program, 2026)
-* **Bachelor of Computer Applications (BCA)** — Govt. Bikram College of Commerce, Patiala (2015)
+* **Bachelor's degree (B.Sc.(CSM))** — Multani Mal Modi College, Patiala (2022)
 
 ---
 
