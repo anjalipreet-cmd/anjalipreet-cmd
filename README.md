@@ -19,7 +19,7 @@ I turn raw datasets into clear, actionable business insights through exploratory
 ### 📂 Featured Projects
 
 1. **[Tableau Customer Churn & Retention Analysis](https://github.com/anjalipreet-cmd/tableau-customer-churn-retention-analysis)**  
-   *Interactive Tableau dashboards and Story analyzing customer churn (47.37%) and **$15.84M revenue at risk**, highlighting support call spikes, contract drivers, and customer segmentation.*  
+   *Interactive Tableau dashboards and Story analyzing customer churn and **revenue at risk**, highlighting support call spikes, contract drivers, and customer segmentation.*  
    `Tableau` `Business Intelligence` `Data Storytelling`
 
 2. **[Metaverse Transactions Power BI Dashboard](https://github.com/anjalipreet-cmd/metaverse-transactions-powerbi-dashboard)**  
@@ -52,4 +52,4 @@ I turn raw datasets into clear, actionable business insights through exploratory
 
 ### 📫 Connect With Me
 * **GitHub:** [@anjalipreet-cmd](https://github.com/anjalipreet-cmd)
-* **Email:** [anjalipreet0411@gmail.com]
+* **Email:** anjalipreet0411@gmail.com
